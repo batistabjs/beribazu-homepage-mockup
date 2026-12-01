@@ -12,4 +12,3 @@ services:
 
 networks:
   g2-nginx_proxy:
-    external: true
