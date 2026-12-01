@@ -8,8 +8,8 @@ services:
     ports:
       - "8072:80"
     networks:
-      - nginx_proxy
+      - g1-nginx_proxy
 
 networks:
-  nginx_proxy:
+  g1-nginx_proxy:
     external: true
