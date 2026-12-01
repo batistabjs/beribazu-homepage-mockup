@@ -12,4 +12,4 @@ services:
 
 networks:
   nginx_proxy:
-    external: true
+    external: false
