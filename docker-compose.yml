@@ -6,10 +6,10 @@ services:
     image: beribazu-homepage-mockup
     container_name: beribazu-homepage-mockup
     ports:
-      - "8072:80"
+      - "8070:80"
     networks:
-      - g2-nginx_proxy
+      - nginx_proxy
 
 networks:
-  g2-nginx_proxy:
+  nginx_proxy:
     external: true
